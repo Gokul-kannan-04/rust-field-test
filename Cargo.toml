@@ -6,3 +6,10 @@ edition = "2024"
 [dependencies]
 thiserror = "2.0"
 
+
+# Fast iteration builds: thin LTO + parallel codegen. Shipped `release` profile unchanged.
+[profile.release-fast]
+inherits = "release"
+opt-level = 2
+lto = "thin"
+codegen-units = 16
