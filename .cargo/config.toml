@@ -1,6 +1,0 @@
-# Fast builds: sccache (shared dep cache) + lld linker. Requires sccache + ld.lld on PATH (~/.cargo/bin).
-[build]
-rustc-wrapper = "sccache"
-
-[target.x86_64-pc-windows-gnu]
-rustflags = ["-C", "link-arg=-fuse-ld=lld"]
